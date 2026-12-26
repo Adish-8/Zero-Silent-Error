@@ -1,0 +1,16 @@
+aws_region            = "ap-south-1"
+environment           = "prod"
+public_domain_name    = "bharatdoc.example.com"
+acm_certificate_arn   = "arn:aws:acm:ap-south-1:111122223333:certificate/replace-with-your-certificate-id"
+cognito_domain_prefix = "replace-with-a-unique-prefix"
+
+# Optional. Use only a deployed Patram inference endpoint, not a model or Playground URL.
+patram_endpoint_url = ""
+patram_model_id     = "bharatgenai/Patram1.5-7B"
+
+# OpenAI API billing is separate from ChatGPT Free/Plus. Keep disabled unless explicitly enabled.
+ai_chat_provider = "disabled"
+openai_model     = "gpt-4o-mini"
+
+# Keep at least two ECS tasks in each production service.
+desired_count = 2
